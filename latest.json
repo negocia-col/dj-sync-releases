@@ -1,8 +1,8 @@
 {
-  "version": "0.11.0",
-  "notas": "Nueva pantalla para armar tu set: BPM, tonalidad y energía de cada canción. Los FLAC y WAV ya suenan en cualquier CDJ, y la lista sigue sola si el motor se desconecta un momento.",
+  "version": "0.12.0",
+  "notas": "Lleva tu set a Rekordbox con un botón, con tonalidad y energía, y ahí se ve si cada canción es MP3, FLAC o WAV. La lista también avisa cuando un WAV era falso.",
   "url": {
-    "mac": "https://github.com/negocia-col/dj-sync-releases/releases/download/v0.11.0/DJ.Sync-0.11.0.dmg",
-    "win": "https://github.com/negocia-col/dj-sync-releases/releases/download/v0.11.0/DJ.Sync.Setup.0.11.0.exe"
+    "mac": "https://github.com/negocia-col/dj-sync-releases/releases/download/v0.12.0/DJ.Sync-0.12.0.dmg",
+    "win": "https://github.com/negocia-col/dj-sync-releases/releases/download/v0.12.0/DJ.Sync.Setup.0.12.0.exe"
   }
 }
